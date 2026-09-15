@@ -129,6 +129,7 @@ export const OriginatorFlags = () => {
 }
 
 export const SharedFlagGroups = () => {
+  // Demo using sharedFlagGroups to link the flagging of TEMPPR01 and PREXPR01
   const [flags, setFlags] = useState<FlaggedPoint[]>([])
 
   return (
