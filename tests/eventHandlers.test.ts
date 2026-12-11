@@ -16,7 +16,7 @@ test.each([
     },
     setScale
   }
-  const event = { key: keyPressed, preventDefault: () => null }
+  const event = { key: keyPressed }
 
   // @ts-expect-error - Only partially implementing uPlot/KeyboardEvent for the test
   onKeyDown(u)(event)
@@ -40,7 +40,7 @@ test.each([
     },
     setScale
   }
-  const event = { key: keyPressed, preventDefault: () => null }
+  const event = { key: keyPressed }
 
   // @ts-expect-error - Only partially implementing uPlot/KeyboardEvent for the test
   onKeyDown(u)(event)
