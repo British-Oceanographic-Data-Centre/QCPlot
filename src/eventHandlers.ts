@@ -25,6 +25,7 @@ export const onKeyDown = (u: uPlot) => (e: KeyboardEvent) => {
     }
     u.setScale(horizontalScale, { min: horizMin + adjustment, max: horizMax + adjustment })
     u.setScale(verticalScale, { min: vertMin, max: vertMax })
+    e.preventDefault() // Don't let the arrow keys scroll the page as well
   } else if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
     if (e.key === 'ArrowUp') {
       adjustment = isVertical ? -vertStep : vertStep
@@ -33,5 +34,6 @@ export const onKeyDown = (u: uPlot) => (e: KeyboardEvent) => {
     }
     u.setScale(verticalScale, { min: vertMin + adjustment, max: vertMax + adjustment })
     u.setScale(horizontalScale, { min: horizMin, max: horizMax })
+    e.preventDefault() // Don't let the arrow keys scroll the page as well
   }
 }
